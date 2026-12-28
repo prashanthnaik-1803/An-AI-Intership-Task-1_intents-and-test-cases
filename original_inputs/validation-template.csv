@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 records grouped into 3 intents; answers and actions match source","24 records found. 3 intents identified. Answers and actions match original data.",,
+T02,Missing or empty input,"System detects empty input and does not generate a matrix","Empty test file created; no data records available",,
+T03,Constraint violation,"System detects missing required question field and flags the record","Test record created with an empty question field; missing value confirmed",,

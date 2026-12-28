@@ -1,0 +1,2 @@
+T02,Missing or empty input,"System detects empty input and does not generate a matrix","Validator reports: FAIL: Input file is empty.",PASS,T02_empty_input_evidence.png
+T03,Constraint violation,"System detects missing required question field and flags the record","Validator reports: FAIL: Question is empty at row 2.",PASS,T03_invalid_input_evidence.png
